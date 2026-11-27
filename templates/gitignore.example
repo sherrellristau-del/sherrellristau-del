@@ -1,0 +1,24 @@
+# Copy and tailor this file as .gitignore in each project.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+coverage/
+htmlcov/
+dist/
+build/
+*.log
+# Unignore data deliberately if it is licensed, safe and small enough to publish.
+data/raw/
+data/processed/
+# Ignoring files does not remove them from existing commits.
